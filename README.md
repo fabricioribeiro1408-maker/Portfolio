@@ -1,6 +1,6 @@
 # Fabricio Ribeiro — Portfolio Interativo
 
-> Analista de Suporte Técnico N3 Sênior & IA Aplicada | 6+ anos em Suporte/CS | B2B, B2G & ISPs
+> Analista de Suporte Técnico N2 II & IA Aplicada | 6+ anos em telecom e suporte | B2B Enterprise & B2G
 
 Portfolio profissional interativo com tema dark premium, construído com HTML, CSS e JavaScript puro — sem frameworks, sem dependências, sem complexidade desnecessária.
 
@@ -10,7 +10,7 @@ Portfolio profissional interativo com tema dark premium, construído com HTML, C
 
 ## Sobre o Projeto
 
-Este portfolio foi criado para apresentar minha trajetória como Analista de Suporte Técnico N3 Sênior (escalonamento de contas críticas), com base em Customer Success e Inteligência Artificial aplicada, de forma que o próprio site demonstre na prática as competências que descrevo — dados, tecnologia e resultado real.
+Este portfolio foi criado para apresentar minha trajetória como Analista de Suporte Técnico N2 II (escalonamento técnico e projetos B2G), com base em dados e Inteligência Artificial aplicada, de forma que o próprio site demonstre na prática as competências que descrevo — dados, tecnologia e resultado real.
 
 O diferencial não está em qual framework foi usado, mas em **como** foi usado. Cada interação, efeito visual e funcionalidade foi pensada para comunicar algo sobre meu perfil profissional.
 
@@ -74,7 +74,7 @@ portfolio/
 Tela de carregamento com logo "FR" e barra de progresso animada. Barra de progresso no topo acompanha o scroll da página em tempo real.
 
 ### 2. Hero
-Apresentação principal com foto, título, subtítulo e CTAs. Inclui contadores animados (6+ anos, N3, B2B / B2G, AI) e efeito de spotlight que segue o cursor.
+Apresentação principal com foto, título, subtítulo e CTAs. Inclui contadores animados (6+ anos, N2 II, B2B / B2G, AI) e efeito de spotlight que segue o cursor.
 
 ### 3. Code Marquee
 Faixa horizontal com código real de CS rolando continuamente — queries SQL, scripts Python de predição de churn, métricas de SLA. Reforça o perfil técnico-analítico.
@@ -110,8 +110,8 @@ Terminal bash funcional com comandos reais que navegam pelo site:
 
 ### 6. Experiência (// 02)
 Cinco posições profissionais em cards com tags de competência, datas e bullets detalhados:
-- **Brisanet Telecomunicações** — Analista de Suporte Técnico N3 Sênior (atual, desde dez/2026 — promoção interna)
-- **Brisanet Telecomunicações** — Analista de Suporte Técnico N2 Pleno
+- **Brisanet Telecomunicações** — Analista de Suporte Técnico N2 II (atual, desde dez/2026 — promoção interna)
+- **Brisanet Telecomunicações** — Analista de Suporte Técnico N2 I
 - **Brisanet Telecomunicações** — Analista de Suporte Técnico N1 Júnior
 - **Brisanet Telecomunicações** — Operador de Suporte Técnico
 - **Infraline Telecomunicações** — Técnico em Telecomunicações & Suporte Técnico
@@ -231,7 +231,7 @@ Este projeto é de uso pessoal. O código pode ser usado como referência, mas o
 
 <p align="center">
   <strong>Fabricio Ribeiro</strong><br>
-  Customer Success & AI Specialist<br>
+  Suporte Técnico N2 II & IA Aplicada<br>
   Pau dos Ferros — RN, Brasil<br><br>
   <a href="mailto:fabricioribeiro1408@gmail.com">fabricioribeiro1408@gmail.com</a> · 
   <a href="https://www.linkedin.com/in/fabricioribeiro-7013363ab">LinkedIn</a>
