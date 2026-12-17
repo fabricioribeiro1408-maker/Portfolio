@@ -109,9 +109,8 @@ Terminal bash funcional com comandos reais que navegam pelo site:
 | `clear` | Limpar terminal |
 
 ### 6. Experiência (// 02)
-Cinco posições profissionais em cards com tags de competência, datas e bullets detalhados:
-- **Brisanet Telecomunicações** — Analista de Suporte Técnico N2 II (atual, desde dez/2026 — promoção interna)
-- **Brisanet Telecomunicações** — Analista de Suporte Técnico N2 I
+Quatro posições profissionais em cards com tags de competência, datas e bullets detalhados:
+- **Brisanet Telecomunicações** — Analista de Suporte Técnico N2 II (atual, desde jun/2024)
 - **Brisanet Telecomunicações** — Analista de Suporte Técnico N1 Júnior
 - **Brisanet Telecomunicações** — Operador de Suporte Técnico
 - **Infraline Telecomunicações** — Técnico em Telecomunicações & Suporte Técnico
